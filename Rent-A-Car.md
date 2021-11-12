@@ -41,6 +41,8 @@ Generó un poco de confusión debido a que, dependiendo de los permisos con los 
 ## Transferir datos de una ventana a otra
 La conexión de ventanas no se logro, por lo tanto se hizo todo en una misma ventana.
 
+## Transferir datos a la ventana desde otra clase
+La modificacion de labels o cuadros de texto no se logro desde otra ventana que no fuera MainWindows, debiddo a esto el resultado no se muestra en la pantalla pero si como un print en la consola
 
 
 
