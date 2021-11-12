@@ -10,3 +10,37 @@ El usuario quiere alquilar un automóvil, pero desea alquilar un automóvil con 
 
 # Diagrama de clases
 ![](https://github.com/olman2020/PruebaProyecto2/blob/main/prueba/Img/Diagrama%20en%20blanco.png)
+
+# Descripción de estructuras de datos desarrolladas
+## Vector
+La estructura predefinida en C ++ se denomina vector, que se utiliza para reconstruir el diccionario en el lado del socket que recibe, en el que se debe almacenar un código diferente correspondiente a cada símbolo. Cabe destacar que todos los valores almacenados en un vector deben ser del mismo tipo.
+## Backtracking
+El retroceso es una técnica de programación que implica la toma de decisiones posteriores con limitaciones específicas como objetivo. Cuando se enfrente a una situación en la que alguna decisión no cumpla con el límite dado, vuelva al estado seguro anterior y tome decisiones diferentes dentro de los parámetros dados, repita este proceso hasta lograr la meta.
+
+El algoritmo de retroceso utilizado es una modificación del algoritmo de construcción del laberinto de retroceso en profundidad primero. Nuestra versión utiliza una matriz cuadrada impar. Representamos una pared redondeada en cada posición impar del índice de la matriz, utilizando un objeto MapTile con un identificador numérico específico. A continuación, siga el flujo del backtracker de profundidad, la diferencia es que las posiciones de los dos índices del índice actual se consideran vecinas. El algoritmo usa la pila para retroceder.
+
+# Descripción algoritmos desarrollados
+
+## Formación de grafos aleatorios
+
+Se toma una lista de ciudades introducidas, y de manera aleatoria las selecciona y posiciona. Esto depende de cuantos vertices introduzca el ususario
+
+## La mejor ruta
+
+Una vez el grafo hecho y la ciudades son introducidas por el usuario, se compara la mejor ruta para llegar al destino
+
+## Elección del carro
+
+Después de ver las opciones el usuario puede elegir un auto que sea ideal para el viaje.
+
+# Problemas encontrados
+
+## Desventajas de QT
+Generó un poco de confusión debido a que, dependiendo de los permisos con los que realicemos la instalación, las herramientas de Qt pueden o no ser agregadas al path por el instalador.
+
+## Transferir datos de una ventana a otra
+La conexión de ventanas no se logro, por lo tanto se hizo todo en una misma ventana.
+
+
+
+
