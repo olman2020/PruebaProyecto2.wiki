@@ -1,7 +1,7 @@
-Instituto Tecnológico de Costa Rica
-Área Académica Ingeniería en Computadores
-CE2103 - Algoritmos y Estructuras de Datos II
-Segundo Semestre 2021
+Instituto Tecnológico de Costa Rica 
+Área Académica Ingeniería en Computadores  
+CE2103 - Algoritmos y Estructuras de Datos II  
+Segundo Semestre 2021  
 Proyecto II
 
 # Breve Descripción del Problema
