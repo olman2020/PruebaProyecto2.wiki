@@ -1,4 +1,4 @@
-Instituto Tecnológico de Costa Rica 
+Instituto Tecnológico de Costa Rica   
 Área Académica Ingeniería en Computadores  
 CE2103 - Algoritmos y Estructuras de Datos II  
 Segundo Semestre 2021  
